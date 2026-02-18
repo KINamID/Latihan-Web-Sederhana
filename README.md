@@ -21,3 +21,6 @@ Project ini dibuat sebagai latihan untuk:
 - Memahami manipulasi DOM
 - Mengimplementasikan animasi berbasis scroll
 - Meningkatkan kerapihan struktur project frontend
+
+## 🌐 Demo
+https://kinamid.github.io/Latihan-Web-Sederhana/
